@@ -1,0 +1,4 @@
+interface:
+  display_name: "k.LAB Documentation Harvester"
+  short_description: "Build and maintain the k.LAB handbook from stack sources"
+  default_prompt: "Use $klab-documentation-harvester to update the k.LAB handbook from the configured stack projects."

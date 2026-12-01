@@ -1,0 +1,20 @@
+site_name: k.LAB Handbook
+site_description: A guide to making observations, modeling knowledge and developing with k.LAB.
+theme:
+  name: mkdocs
+  color_mode: auto
+  nav_style: dark
+extra_css:
+  - stylesheets/klab.css
+nav:
+  - Home: index.md
+  - User guide:
+      - Observations and digital twins: guide/observations.md
+  - Developers:
+      - Java: developers/java.md
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    anchors: warn
+    unrecognized_links: warn

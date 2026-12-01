@@ -1,0 +1,18 @@
+:root {
+  --klab-accent: #286953;
+}
+
+[data-bs-theme="dark"] {
+  --klab-accent: #83c9ac;
+}
+
+main h1,
+[role="main"] h1 {
+  border-bottom: 0.15rem solid var(--klab-accent);
+  padding-bottom: 0.3em;
+}
+
+blockquote {
+  border-inline-start: 0.2rem solid var(--klab-accent);
+  padding-inline-start: 1em;
+}

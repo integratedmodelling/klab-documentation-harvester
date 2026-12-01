@@ -1,0 +1,38 @@
+# Site-owned instructions for the agent. Edit these in the handbook project.
+# Appearance and published navigation live in mkdocs.yml.
+editorial:
+  audiences:
+    - Scientists and modelers using k.LAB
+    - Developers integrating with k.LAB, primarily in Java
+  priorities:                         # Highest priority first
+    - Help a newcomer make and interpret a first observation.
+    - Explain semantic modeling and using the IDE through concrete tasks.
+    - Show how to discover and use authorities and components.
+    - Give Java developers a working path from a client to an observation.
+  voice: Explain the scientific task first. Define k.LAB terms at first use.
+  structure: []                       # Optional ordered chapters, each with title and covers
+  appearance: []                      # Optional visual directions in plain language
+  omit:
+    - Internal engineering handoffs and unshipped proposals
+
+sources:
+  projects:                           # Names or shell globs of sibling Git checkouts
+    - klab-services
+    - klab-ide
+    - klab.authority.*
+    - klab.component.*
+  exclude_projects: []                # For example, a local duplicate checkout
+  documents: ['*.md', '*.markdown', '*.adoc', '*.asciidoc', '*.rst', 'README*', '*/README*', 'docs/*.txt', '*/docs/*.txt']
+  exclude_paths: ['AGENTS.md', '.github/*', '.agents/*', '.claude/*', '.codex/*', '.impeccable/*', 'site/*']
+  exclude_directories: [target, build, dist, node_modules, .venv, venv, __pycache__]
+  evidence: {}                        # Project name -> extra globs for cited code, tests or assets
+
+python:
+  mode: deferred                      # Change to integrated after the client lands
+  project: klab-services
+  source_ref: refs/remotes/origin/feat/python-final-candidate-acceptance
+  directory: python-client            # Relative to the repository, or . for the entire tree
+  related_documents: ['docs/PYTHON_CLIENT_*.md']
+  target_ref: refs/remotes/origin/develop
+  integration_commit: null            # Full SHA of the landing commit on the target
+  evidence: ['*.py', '*.ipynb', 'pyproject.toml', '*/pyproject.toml', 'setup.cfg', '*/setup.cfg']
