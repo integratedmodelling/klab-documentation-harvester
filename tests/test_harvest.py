@@ -63,15 +63,18 @@ class HarvestTest(unittest.TestCase):
                             "AGENTS.md": "# Contributor notes", "python-client/README.md": "# Draft",
                             "target/report.md": "generated", "api/Scope.java": "interface Scope {}"})
         put(service / "docs/new note.md", "Working-tree addition")
-        names = ["klab-ide", "klab.authority.taxa", "klab.component.field", "klab-languages"]
+        names = ["klab-ide", "klab.authority.taxa", "klab.component.field", "klab-languages", "field-notes"]
         for name in names + ["klab-docsite", "klab-docs", "klab-documentation-harvester"]:
             self.repo(name, {"README.md": name})
+        grammar = "org.integratedmodelling.languages.kim/src/org/integratedmodelling/languages/Kim.xtext"
+        put(self.workspace / "klab-languages" / grammar, "grammar example.Kim")
         config = self.policy()
-        config["sources"]["projects"].extend(["klab-languages", "klab-doc*"])
+        config["sources"]["projects"].extend(["field-notes", "klab-doc*"])
         config["sources"]["evidence"]["klab-services"] = ["api/Scope.java"]
         self.configure(config)
         snapshot = self.scan()["snapshot"]
         self.assertEqual(set(snapshot["sources"]), {"klab-services", *names})
+        self.assertIn(grammar, snapshot["sources"]["klab-languages"]["files"])
         self.assertEqual(set(snapshot["sources"]["klab-services"]["files"]),
                          {"README.md", "docs/AGENTS.md", "docs/new note.md", "api/Scope.java"})
         harvest.accept(self.site)

@@ -1,11 +1,14 @@
 # Site-owned instructions for the agent. Edit these in the handbook project.
 # Appearance and published navigation live in mkdocs.yml.
 editorial:
+  landing: Explain the philosophy and rationale of the semantic commons through a scientific question, then take the reader into Modeler and their first observation.
   audiences:
     - Scientists and modelers using k.LAB
     - Developers integrating with k.LAB, primarily in Java
   priorities:                         # Highest priority first
     - Help a newcomer make and interpret a first observation.
+    - Treat digital twins as the primary user workspace, including focus, evidence, sharing and lifetime.
+    - Maintain a reference for languages, scopes and each operational service before Java developers.
     - Explain semantic modeling and using the IDE through concrete tasks.
     - Show how to discover and use authorities and components.
     - Give Java developers a working path from a client to an observation.
@@ -19,13 +22,15 @@ sources:
   projects:                           # Names or shell globs of sibling Git checkouts
     - klab-services
     - klab-ide
+    - klab-languages
     - klab.authority.*
     - klab.component.*
   exclude_projects: []                # For example, a local duplicate checkout
   documents: ['*.md', '*.markdown', '*.adoc', '*.asciidoc', '*.rst', 'README*', '*/README*', 'docs/*.txt', '*/docs/*.txt']
   exclude_paths: ['AGENTS.md', '.github/*', '.agents/*', '.claude/*', '.codex/*', '.impeccable/*', 'site/*']
   exclude_directories: [target, build, dist, node_modules, .venv, venv, __pycache__]
-  evidence: {}                        # Project name -> extra globs for cited code, tests or assets
+  evidence:                           # Project name -> extra globs for cited code, tests or assets
+    klab-languages: ['*/src/org/integratedmodelling/languages/*.xtext', '*/src/org/integratedmodelling/languages/Generate*.mwe2']
 
 python:
   mode: deferred                      # Change to integrated after the client lands

@@ -8,10 +8,20 @@ extra_css:
   - stylesheets/klab.css
 nav:
   - Home: index.md
-  - User guide:
-      - Observations and digital twins: guide/observations.md
-  - Developers:
-      - Java: developers/java.md
+  - Get started:
+      - Make an observation in Modeler: guide/observations.md
+  - Digital twins:
+      - Work in a twin: digital-twins/index.md
+  - Reference:
+      - Languages: reference/languages/index.md
+      - Scopes: reference/scopes.md
+      - Services:
+          - Resources: reference/services/resources/index.md
+          - Reasoner: reference/services/reasoner/index.md
+          - Resolver: reference/services/resolver/index.md
+          - Runtime: reference/services/runtime/index.md
+  - Java developers:
+      - Java client: developers/java.md
 validation:
   nav:
     omitted_files: warn

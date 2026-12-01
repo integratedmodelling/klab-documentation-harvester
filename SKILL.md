@@ -1,6 +1,6 @@
 ---
 name: klab-documentation-harvester
-description: Build or update a user-facing k.LAB MkDocs handbook from the services, IDE, authority, component and additional configured repositories. Use for cross-project documentation synthesis, corrections to the source guides, and maintenance of the handbook's Java and integrated Python developer guides.
+description: Build or update a k.LAB MkDocs handbook from the stack repositories. Use for cross-project synthesis, source-guide corrections, digital twin user guides, the language, scope and service reference, and Java or integrated Python developer documentation.
 ---
 
 # Harvest the k.LAB handbook
@@ -26,6 +26,9 @@ Python is **deferred until integration into `develop`**. Its development source 
 
 ## Write the edition
 
+- Open the landing page with the k.LAB philosophy and the rationale for a semantic commons. Show why a shared worldview, independently maintained contributions and traceable observations matter through one scientific question. Lead straight from that question into Modeler and the first observation. Use the site's `editorial.landing` direction when provided.
+- Give **Digital twins** a prominent user chapter after getting started. Show what a user works with, how to select the focal twin, subject and observer, how to inspect a result, and how access and persistence affect returning to or sharing it. Connect it to the first observation and the Runtime reference.
+- Place **Reference** immediately before **Java developers** in the default navigation. Give languages, scopes and services distinct entries. For each operational service, publish a substantive overview, a public API section, configuration and a web API description. The [reference authoring guide](references/handbook-reference.md) identifies the owning evidence and the distinctions to preserve. Use the maintained site's explicit outline for edition-specific changes.
 - Organize around tasks such as choosing an observable, establishing a context, interpreting a result, publishing a model or extending k.LAB. Join evidence from the services, the IDE and the relevant provider on the same page when they explain one task. Give prerequisites, the action, the observable outcome and any consequential limitation.
 - Give developers their own language-specific entry points. Lead with Java. Share a conceptual explanation across languages and use the actual client API and idioms for each worked example. Expand the small starter into the requested coverage.
 - On an update, reconcile the previous page section by section. Keep sound human-written explanations, examples, slugs, anchors and styling. Change stale claims, merge duplicate accounts and integrate new material once. A missing repository or a moved source triggers investigation. Retire a public instruction only on evidence, and preserve a route from a moved page if readers depend on its URL.
@@ -33,6 +36,6 @@ Python is **deferred until integration into `develop`**. Its development source 
 
 ## Verify and finish
 
-Rescan after upstream corrections or evidence configuration changes. Review the site diff and render it with `python -m mkdocs build --strict -f <site>/mkdocs.yml`, using the actual config filename. Check the user and developer paths, local links, anchors, images, theme and example outputs. Run a focused example or owning test for changed technical instructions where possible. Record the scope of any unverified claim or example.
+Rescan after upstream corrections or evidence configuration changes. Review the site diff and render it with `python -m mkdocs build --strict -f <site>/mkdocs.yml`, using the actual config filename. Follow the landing page into Modeler and a twin. Check that the service entries expose all four subjects, that documented HTTP methods and paths resolve to controller mappings, and that reader paths, anchors, images and examples work. Run a focused example or owning test for changed technical instructions where possible. Record the scope of any unverified claim or example.
 
 After reconciling the pending changes and passing validation, run `python <skill>/scripts/harvest.py accept --site <site>`. A partial editorial pass leaves the broader inventory pending. Report the handbook path, major reader-facing changes, original guides revised, checks performed and outstanding coverage. Local build artifacts suffice for a build/update request.

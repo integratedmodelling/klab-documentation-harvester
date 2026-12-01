@@ -4,6 +4,8 @@ An agent skill for building and maintaining a k.LAB handbook in MkDocs. It draws
 
 The skill and the handbook are separate projects. Install this repository as a skill and give the agent a destination for the handbook. Use a new destination such as `klab-handbook` for the first edition. The older `klab-docsite` and `klab-docs` projects are retired. Future harvests use the maintained handbook as their previous edition.
 
+The default handbook introduces the semantic commons, takes the reader into Modeler for a first observation, and gives digital twins their own user chapter. **Reference** precedes **Java developers**. It covers the k.LAB languages, scopes, and each operational service's purpose, API, configuration and web API. The language reference draws on the sibling `klab-languages` grammars.
+
 ## Install the skill
 
 The repository root is the skill directory. Install the entire folder so the agent can find the instructions, references, templates and helper together. Pick the location for your platform.
@@ -74,6 +76,7 @@ python -m mkdocs serve -f ../klab-handbook/mkdocs.yml
 | To change | Edit in the handbook |
 | --- | --- |
 | Readers, priorities, voice and exclusions | `editorial` in `harvest.yml`. Priorities are ordered. Plain-language directions guide the agent on the next harvest. |
+| Change the opening question or introduction | Edit `editorial.landing` in `harvest.yml`. Keep the path into the first Modeler exercise visible from the home page. |
 | Restructure chapters by subject | Set `editorial.structure` in `harvest.yml` to an ordered list of chapter titles and what each should cover. |
 | Describe the look you want | Set `editorial.appearance` in `harvest.yml`. The agent translates these directions into theme options and CSS on the next harvest. |
 | Directly edit the navigation or page order | `nav` in `mkdocs.yml`. An empty editorial outline leaves this as the maintained structure. |

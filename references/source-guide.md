@@ -4,6 +4,8 @@ Use the current checkouts and the edition's priorities. These entry points locat
 
 | Reader question | Start here | Check before publishing |
 | --- | --- | --- |
+| Why share scientific knowledge by meaning, and what does a user do with it? | Services `docs/KLAB.md` and `docs/presentations/SEMANTIC_COMMONS.md`; IDE `docs/DIGITAL_TWINS.md` | Connect the philosophy to a concrete observation in a twin. Check the current UI, rights and persistence policy. |
+| What does a language, scope or operational service promise? | [Reference authoring guide](handbook-reference.md) | Verify syntax, public API, configuration and web bindings against their respective owners. |
 | What does k.LAB observe, and how do I interpret the result? | `klab-services/README.md`, `docs/KLAB.md`, `docs/OBSERVABLES.md`, `docs/OBSERVATION.md`, `docs/DIGITALTWINS.md`, `docs/PROVENANCE.md` | Distinguish the requested meaning, observation context, computed result, dataflow and provenance. Trace the visible outcome through the IDE or a supported client. |
 | How do I get started in the IDE? | `klab-ide/README.md`, `docs/GETTING_STARTED.md` and `docs/IDE.md` in that checkout | Use current product labels, permissions, service prerequisites and a repeatable first task. Check screenshots against the documented edition. |
 | How do I model or contribute knowledge? | Services guides on k.IM, observables, ontology language, observation strategies, resources and k.Actors | Identify the file type, a working example and what the user sees after validation or publication. Check grammar, example and execution support separately when the guide distinguishes them. `klab-services/docs/AGENTS.md` describes k.Actors. Repository-root `AGENTS.md` gives contributor instructions. |
