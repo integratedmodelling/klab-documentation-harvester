@@ -2,7 +2,7 @@
 
 An agent skill for building and maintaining a k.LAB handbook in MkDocs. It draws on the services, IDE, authority and component projects, corrects errors in their original guides, and turns the evidence into documentation organized around what readers want to do. Java has its own developer track. Python joins it once the independently developed client has been integrated and verified.
 
-The skill and the handbook are separate projects. Install this repository as a skill and give the agent a destination for the handbook. Use a new destination such as `klab-handbook` for the first edition. The older `klab-docsite` and `klab-docs` projects are retired. Future harvests use the maintained handbook as their previous edition.
+The skill and the handbook are separate projects. Install this repository as a skill and give the agent a destination for the handbook. Use a new destination for a first edition. The older `klab-docsite` and `klab-docs` projects are retired. To update the maintained edition, use the [k.LAB Handbook](https://github.com/integratedmodelling/klab-handbook).
 
 The default handbook introduces the semantic commons, takes the reader into Modeler for a first observation, and gives digital twins their own user chapter. **Reference** precedes **Java developers**. It covers the k.LAB languages, scopes, and each operational service's purpose, API, configuration and web API. The language reference draws on the sibling `klab-languages` grammars.
 
@@ -16,21 +16,21 @@ The repository root is the skill directory. Install the entire folder so the age
 | Claude Code | `~/.claude/skills/` | `.claude/skills/` | `/klab-documentation-harvester` followed by the request. [Claude Code skills](https://code.claude.com/docs/en/skills) |
 | GitHub Copilot CLI or IDE agent mode | `~/.copilot/skills/` | `.github/skills/` | Ask the agent to use the k.LAB documentation harvester. [GitHub Copilot skills](https://docs.github.com/en/copilot/concepts/customizations/agent-skills) |
 
-For a personal installation, run the following from the root of this checkout. These examples use the Codex location. Substitute the corresponding parent directory from the table for another platform.
+For a personal installation, clone the skill from GitHub into your platform's skill directory. These examples use the Codex location. Substitute the corresponding parent directory from the table for another platform.
 
 **PowerShell**
 
 ```powershell
 $skillParent = Join-Path $HOME '.agents/skills'
 New-Item -ItemType Directory -Force -Path $skillParent | Out-Null
-git clone . (Join-Path $skillParent 'klab-documentation-harvester')
+git clone https://github.com/integratedmodelling/klab-documentation-harvester.git (Join-Path $skillParent 'klab-documentation-harvester')
 ```
 
 **macOS or Linux**
 
 ```sh
 mkdir -p "$HOME/.agents/skills"
-git clone . "$HOME/.agents/skills/klab-documentation-harvester"
+git clone https://github.com/integratedmodelling/klab-documentation-harvester.git "$HOME/.agents/skills/klab-documentation-harvester"
 ```
 
 The installed clone can receive committed skill updates with `git pull --ff-only` from its own directory. For a team installation, copy `SKILL.md`, `agents/`, `assets/`, `references/` and `scripts/` into `<project skill directory>/klab-documentation-harvester/` and track those files in the team's project. Start an agent session with access to the site and stack checkouts. Source corrections need write access to the owning checkout. An agent without native skill discovery can read [SKILL.md](SKILL.md) directly.
@@ -45,9 +45,9 @@ python -m venv .venv
 python -m pip install -r assets/site/requirements.txt
 ```
 
-Give the agent the source workspace and destination. This request uses sibling checkouts under `C:\Users\Ferd\git`.
+Give the agent the source workspace and destination. This example uses sibling checkouts under `C:\work\klab`.
 
-> Use the k.LAB documentation harvester to build a new handbook at `C:\Users\Ferd\git\klab-handbook` from the sibling stack checkouts. Prioritize a scientist's first observation and the Java developer guide. Correct source guides where the implementation contradicts them.
+> Use the k.LAB documentation harvester to build a new handbook at `C:\work\klab\klab-handbook` from the sibling stack checkouts. Prioritize a scientist's first observation and the Java developer guide. Correct source guides where the implementation contradicts them.
 
 An update can focus on a single reader task.
 

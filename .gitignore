@@ -1,2 +1,28 @@
-__pycache__/
+# Local Python environments, bytecode and test output
 .venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Root preview output. The starter under assets/site/ is source.
+/site/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+klab.cert
+*.key
+*.p12
+*.pfx
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*~

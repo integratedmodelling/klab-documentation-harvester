@@ -1,2 +1,29 @@
+# MkDocs output and compiled Java examples
 /site/
-/.venv/
+target/
+*.class
+
+# The accepted inventory and coverage notes belong in Git.
+/.harvest/pending.json
+
+# Local Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+klab.cert
+*.key
+*.p12
+*.pfx
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*~
