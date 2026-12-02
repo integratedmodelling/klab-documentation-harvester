@@ -8,6 +8,10 @@ Give digital twins a chapter a scientist can use independently of Java. Follow o
 
 For a language entry, describe the question it answers, where the source lives, the main constructs, a small annotated example and how a reader can check its result. Follow the authoritative grammars in `klab-languages` and the paired Services guides. Cover observable expressions, worldview ontologies, k.IM models, observation strategies and k.Actors. Identify embedded languages and output representations where they affect the author's task. Check both the grammar registration and the project storage rules for filename extensions. Verify execution support independently of parser acceptance.
 
+When writing or harvesting a typed `.kwv` declaration, resolve its keyword and proposed parent against the edition's root-domain `is core` bindings. Prefer `process WaterFlow;` when the plain parent only repeats the process type. The root declares `imod:Process` as the alias for `odo:Process`, so naming it adds no meaning to WaterFlow. In the same hydrology ontology, keep `process Runoff is hydrology:WaterFlow;` because it records a scientific distinction. Apply this review to examples copied from the previous edition as well as newly generated ones.
+
+Read the entire parent expression before shortening it. Keep a bearer in `is imod:Temperature of earth:WaterBody`, a narrower type in `quality LeafAreaIndex is imod:Ratio;`, and any containment expressed by `within`. Preserve the declaration's other clauses, root alias definitions and deliberate equivalences. A matching local name alone cannot establish redundancy. Consult the owning worldview, `klab-services/docs/ONTOLOGY_LANGUAGE.md` and §7.4 of `klab-services/llm/DOMAIN_CONTEXT_PACK.md` when a binding is uncertain.
+
 Explain service, user, session and context scopes. Show the difference between selecting a subject or an observer in one twin and opening another twin. Carry this through permissions, service discovery, cross-service requests, and scope versus twin lifetime. Trace the public scope interfaces, reference client and Runtime ownership.
 
 ## Operational services
