@@ -1,8 +1,8 @@
 # k.LAB Documentation Harvester
 
-An agent skill for building and maintaining a k.LAB handbook in MkDocs. It draws on the services, IDE, authority and component projects, corrects errors in their original guides, and turns the evidence into documentation organized around what readers want to do. Java has its own developer track. Python joins it once the independently developed client has been integrated and verified.
+An agent skill for building and maintaining a k.LAB handbook in MkDocs. It draws on the services, IDE, authority and component projects, corrects errors in their original guides, and turns the evidence into documentation organized around what readers want to do. Java has its own developer track. Python joins it once the independently developed client has been integrated and verified. [Read the published k.LAB Handbook](https://integratedmodelling.github.io/klab-handbook/)
 
-The skill and the handbook are separate projects. Install this repository as a skill and give the agent a destination for the handbook. Use a new destination for a first edition. The older `klab-docsite` and `klab-docs` projects are retired. To update the maintained edition, use the [k.LAB Handbook](https://github.com/integratedmodelling/klab-handbook).
+The skill and the handbook are separate projects. Install this repository as a skill and give the agent a destination for the handbook. Use a new destination for a first edition. The older `klab-docsite` and `klab-docs` projects are retired. To update the maintained edition, use the [handbook source repository](https://github.com/integratedmodelling/klab-handbook).
 
 The default handbook introduces the semantic commons, takes the reader into Modeler for a first observation, and gives digital twins their own user chapter. **Reference** precedes **Java developers**. It covers the k.LAB languages, scopes, and each operational service's purpose, API, configuration and web API. The language reference draws on the sibling `klab-languages` grammars.
 
