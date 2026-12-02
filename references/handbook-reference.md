@@ -14,6 +14,15 @@ Read the entire parent expression before shortening it. Keep a bearer in `is imo
 
 Explain service, user, session and context scopes. Show the difference between selecting a subject or an observer in one twin and opening another twin. Carry this through permissions, service discovery, cross-service requests, and scope versus twin lifetime. Trace the public scope interfaces, reference client and Runtime ownership.
 
+### Check k.IM model actions and names
+
+Read `Kim.xtext` at `ModelStatement` and `ModelAction`, `klab-services/docs/KIM.md` and the edition’s expression and occurrence guides. Check whether a bracketed expression is a source before `as`, a scalar assignment, a procedure, or a change rate. Preserve these distinctions when revising an upstream guide, the LLM context and a previous handbook edition.
+
+- A quality formula belongs in `set to [value]`. The first observable is the default output. Give a two-state example when explaining why one scalar expression can produce different values across the observation geometry.
+- `do [action]`, and a bare expression in action position, denote one invocation with no scalar return. In a process, use `set storage to [value]` for individual states of a declared quality that it affects or creates. For a change rate the grammar is `integrate storage as [rate]`. Establish the target, its role among outputs or dependencies, its unit and the time basis.
+- A stated `named` alias is the expression identifier. For a simple unnamed concept, use the namespace-free lower snake case code name. `hydrology:WaterBalance` can be targeted as `set water_balance to [value]` without an alias. Give complex or colliding ports distinct legal aliases. Check `ObservableSyntaxImpl.codeName`, `SemanticSyntax.ConceptData.codeName` and `GroovyProcessor` before generalizing to other forms.
+- Verify model action examples by parsing **and** inspecting their adapted kind, bound target and diagnostics. Check the Resolver compiler and Runtime before describing whole-action execution or numerical integration as available. Syntax acceptance alone cannot establish either behavior.
+
 ## Operational services
 
 Discover the services shipped by the configured edition. The base stack runs Resources, Reasoner, Resolver and Runtime. The Engine is the client orchestrator. A service type reserved for future discovery does not establish a deployed server. Provide the following four entry points for every operational service, using named sections on a short page or child pages under a dedicated overview:
