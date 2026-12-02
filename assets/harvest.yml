@@ -7,7 +7,7 @@ editorial:
     - Developers integrating with k.LAB, primarily in Java
   priorities:                         # Highest priority first
     - Help a newcomer make and interpret a first observation.
-    - Treat digital twins as the primary user workspace, including focus, evidence, sharing and lifetime.
+    - Treat digital twins as the primary user workspace, including focus, evidence, sharing, lifetime and agent-based modeling with k.Actors examples.
     - Maintain a reference for languages, scopes and each operational service before Java developers.
     - Explain semantic modeling and using the IDE through concrete tasks.
     - Show how to discover and use authorities and components.
@@ -30,6 +30,18 @@ sources:
   exclude_paths: ['AGENTS.md', '.github/*', '.agents/*', '.claude/*', '.codex/*', '.impeccable/*', 'site/*']
   exclude_directories: [target, build, dist, node_modules, .venv, venv, __pycache__]
   evidence:                           # Project name -> extra globs for cited code, tests or assets
+    klab-services:
+      - '*/api/digitaltwin/ContextEvent.java'
+      - '*/runtime/digitaltwin/ObservationBehaviors.java'
+      - '*/runtime/digitaltwin/AgentDirectory.java'
+      - '*/runtime/neo4j/ContextEventJournal.java'
+      - '*/runtime/kactors/RuntimeAgentBase.java'
+      - '*/runtime/libraries/CoreActorLibrary.java'
+      - '*/runtime/language/EventHandlerSyntaxTest.java'
+      - '*/runtime/language/ObservationBindingSyntaxTest.java'
+      - '*/runtime/neo4j/ContextEventJournalTest.java'
+      - 'tools/validation/ContextBehaviorLiveCheck.java'
+      - 'tools/validation/context-behavior-cessation.kactors.template'
     klab-languages: ['*/src/org/integratedmodelling/languages/*.xtext', '*/src/org/integratedmodelling/languages/Generate*.mwe2']
 
 python:

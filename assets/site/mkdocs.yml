@@ -12,6 +12,7 @@ nav:
       - Make an observation in Modeler: guide/observations.md
   - Digital twins:
       - Work in a twin: digital-twins/index.md
+      - Agent-based modeling: digital-twins/agent-based-modeling.md
   - Reference:
       - Languages: reference/languages/index.md
       - Scopes: reference/scopes.md
