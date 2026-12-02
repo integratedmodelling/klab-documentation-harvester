@@ -18,6 +18,6 @@ model hydrology:WaterBalance
 ;
 ```
 
-Give an input an alias such as `named precipitation` when a shorter or distinct identifier helps. In a process, `do` describes a whole action with no scalar return. An assignment names the affected quality, for example `set storage to [next_storage]`. A change-rate clause uses `integrate storage as [inflow_rate]`. Check the edition's runtime support before choosing a procedure or rate for a runnable example.
+Give an input an alias such as `named precipitation` when a shorter or distinct identifier helps. In a process, `do` describes a whole action with no scalar return. An assignment names the affected quality, for example `set storage to [next_storage]`. A change-rate clause uses `integrate storage as [inflow_rate]`. Supply the rate in target units per second. The Runtime multiplies it by the actual elapsed seconds and adds the result to the prior stock independently at each position.
 
 For example, the meaning of elevation belongs in the worldview, a model can describe how a raster supplies it, and an application can request it for a selected region. Test the declaration against the loaded worldview and the model against a subject within its coverage. [Make an observation](../../guide/observations.md)
