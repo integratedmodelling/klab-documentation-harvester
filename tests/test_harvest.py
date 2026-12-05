@@ -141,7 +141,10 @@ class HarvestTest(unittest.TestCase):
         git(repo, "update-ref", "refs/remotes/origin/feat/python-final-candidate-acceptance", landing)
         git(repo, "switch", "-q", "main")
         before_status = git(repo, "status", "--porcelain")
-        harvest.inspect_candidate(self.site, self.workspace)
+        config = self.policy()
+        config["python"].update(mode="deferred", integration_commit=None)
+        self.configure(config)
+        harvest.inspect_python(self.site, self.workspace)
         self.assertIn(landing, self.messages.getvalue())
         self.assertIn("docs/PYTHON_CLIENT_ACCEPTANCE_MAP.md", self.messages.getvalue())
         self.assertFalse((self.site / ".harvest").exists())
@@ -154,6 +157,10 @@ class HarvestTest(unittest.TestCase):
         self.assertTrue(any("full SHA" in gap for gap in awaiting_landing["unavailable"]))
         config["python"].update(mode="integrated", integration_commit=landing, target_ref="refs/heads/integration")
         self.configure(config)
+        config["python"]["source_ref"] = "refs/heads/absent-candidate"
+        self.configure(config)
+        harvest.inspect_python(self.site, self.workspace)
+        self.assertIn("refs/heads/integration at " + landing, self.messages.getvalue())
         receipt = self.scan()["snapshot"]["sources"]["@python"]
         self.assertEqual(receipt["commit"], landing)
         path = "python-client/README.md"

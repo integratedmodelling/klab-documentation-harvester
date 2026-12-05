@@ -1,6 +1,6 @@
 # k.LAB Documentation Harvester
 
-An agent skill for building and maintaining a k.LAB handbook in MkDocs. It draws on the services, IDE, authority and component projects, corrects errors in their original guides, and turns the evidence into documentation organized around what readers want to do. Java has its own developer track. Python joins it once the independently developed client has been integrated and verified. [Read the published k.LAB Handbook](https://integratedmodelling.github.io/klab-handbook/)
+An agent skill for building and maintaining a k.LAB handbook in MkDocs. It draws on the services, IDE, authority and component projects, corrects errors in their original guides, and turns the evidence into documentation organized around what readers want to do. Java has its own developer track. The Python developers and Notebooks chapters cover the integrated client and independently runnable examples. [Read the published k.LAB Handbook](https://integratedmodelling.github.io/klab-handbook/)
 
 The skill and the handbook are separate projects. Install this repository as a skill and give the agent a destination for the handbook. Use a new destination for a first edition. The older `klab-docsite` and `klab-docs` projects are retired. To update the maintained edition, use the [handbook source repository](https://github.com/integratedmodelling/klab-handbook).
 
@@ -82,7 +82,7 @@ python -m mkdocs serve -f ../klab-handbook/mkdocs.yml
 | Directly edit the navigation or page order | `nav` in `mkdocs.yml`. An empty editorial outline leaves this as the maintained structure. |
 | Change appearance | `site_name`, `theme` and `extra_css` in `mkdocs.yml`. The starter includes `docs/stylesheets/klab.css` with a `--klab-accent` color. Set theme options or install the theme used by your own site. [MkDocs configuration](https://www.mkdocs.org/user-guide/configuration/) |
 | Add a source, filter a duplicate or track a cited test | `sources.projects`, `exclude_projects` and `evidence` in `harvest.yml`. The two wildcard families pick up new authority and component checkouts automatically. |
-| Inspect or enable Python | `python.source_ref` defaults to `origin/feat/python-final-candidate-acceptance` in `klab-services`. Use `python-source` to inspect the candidate. Enable the guide after the verified landing in `develop`. [Python source procedure](references/python.md) |
+| Update Python and notebooks | Run `python-source` to verify the landing and inspect the target revision. Pin that client for notebook installation, execute the examples, and record the results. [Python and notebook procedure](references/python.md) |
 
 A field-oriented edition can use the following entries in the existing `editorial` mapping.
 

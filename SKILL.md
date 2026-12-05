@@ -22,7 +22,7 @@ Use the [source and audience guide](references/source-guide.md) to trace claims 
 
 Correct a demonstrably stale or contradictory original guide in the checkout that owns it. Preserve its technical detail, authorial intent, unrelated edits and repository conventions. Then synthesize the verified account for the handbook. A site-only or audit request sets a narrower scope. Record source gaps, unresolved conflicts and edits that require a checkout the agent cannot write.
 
-Python is **deferred until integration into `develop`**. Its development source of truth is the remote `klab-services` branch `feat/python-final-candidate-acceptance`. Keep new Python instructions and navigation out of the edition while deferred. To inspect the candidate or enable the guide after it lands, read the [Python source procedure](references/python.md).
+Maintain a separate **Python developers** chapter from the integrated client and a **Notebooks** chapter for external readers. Use the verified target commit, installed public API and scientific qualification record. Ship a downloadable notebook with its portable inputs, run it in a fresh kernel and record which live examples passed. Follow the [Python and notebook procedure](references/python.md).
 
 ## Write the edition
 

@@ -23,6 +23,10 @@ nav:
           - Runtime: reference/services/runtime/index.md
   - Java developers:
       - Java client: developers/java.md
+  - Python developers:
+      - Connect an application: developers/python.md
+  - Notebooks:
+      - Run an example: notebooks/index.md
 validation:
   nav:
     omitted_files: warn

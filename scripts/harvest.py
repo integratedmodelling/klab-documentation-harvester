@@ -163,17 +163,21 @@ def python_files(repo, commit, sources, python):
     return files
 
 
-def inspect_candidate(site, workspace):
+def inspect_python(site, workspace):
     _, sources, python = load_config(site)
     repo = workspace / python["project"]
-    ref = python["source_ref"]
-    commit = commit_at(repo, ref)
-    files = python_files(repo, commit, sources, python)
+    if python["mode"] == "integrated":
+        receipt = integrated_python(repo, sources, python)
+        ref, commit, files = receipt["ref"], receipt["commit"], receipt["files"]
+    else:
+        ref = python["source_ref"]
+        commit = commit_at(repo, ref)
+        files = python_files(repo, commit, sources, python)
     print(f"{repo.name} {ref} at {commit}")
     for path in sorted(files):
         if any_match(path, sources["documents"] + python.get("related_documents", [])):
             print(path)
-    print(f"{len(files)} documentation and supporting files at the candidate revision.")
+    print(f"{len(files)} documentation and supporting files at the configured revision.")
 
 
 def integrated_python(repo, sources, python):
@@ -318,7 +322,7 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     for name, help_text in (("init", "start a handbook or adopt a maintained MkDocs site"),
                             ("scan", "inventory inputs and report changes since review"),
-                            ("python-source", "inspect the remote-tracking candidate without publishing it"),
+                            ("python-source", "inspect the configured Python revision and its documentation"),
                             ("accept", "record the reconciled inventory after validation")):
         command = commands.add_parser(name, help=help_text)
         command.add_argument("--site", type=Path, required=True, help="directory of the handbook project")
@@ -336,7 +340,7 @@ def main():
         elif args.command == "scan":
             scan(site, args.workspace.resolve())
         elif args.command == "python-source":
-            inspect_candidate(site, args.workspace.resolve())
+            inspect_python(site, args.workspace.resolve())
         else:
             accept(site)
     except (OSError, ValueError, KeyError, TypeError, Unavailable, yaml.YAMLError) as exc:
