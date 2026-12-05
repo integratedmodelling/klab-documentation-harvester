@@ -22,25 +22,12 @@ Read the entire parent expression before shortening it. Keep a bearer in `is imo
 
 Explain service, user, session and context scopes. Show the difference between selecting a subject or an observer in one twin and opening another twin. Carry this through permissions, service discovery, cross-service requests, and scope versus twin lifetime. Trace the public scope interfaces, reference client and Runtime ownership.
 
-### Check k.WV inheritance on attribution
+### Check k.WV predicate parents and implications
 
-Distinguish `is` (taxonomic specialization), bare `inherits` (a restriction on the
-declaring concept), and opt-in `inherits <predicate refs> on attribution;`. Keep the
-clause and declaration terminator intact in harvested examples; never insert the suffix
-into legacy examples merely to modernize them. For the new form, show positive directional
-attribution between supported identity, attribute and realm predicates. The derived
-predicate must be applicable and effective on the same bearer, operand and support;
-show that the authored expression and its identity do not change. Do not infer the
-reverse, propagate negative or absent evidence, describe role conferral, or imply new
-runtime consequences.
-
-Trace the example to the edition's k.WV grammar, Services adapter, accepted Reasoner
-semantics and a focused test, along with the owning ontology guide and context pack.
-Record those revisions and separately record parser, integration and release status.
-When the evidence supports only an intended or worktree-only feature, label it accordingly
-and leave it out of executable examples for older editions. In a verified example include
-a same-operand positive, a different-operand or bearer negative, and a bare `inherits`
-control. Do not infer deployment from a syntax example or a passing parser test.
+Explain that predicate `inherits` declares a taxonomic parent. A predicate's
+`implies` clause can attribute another predicate on the same bearer and trigger
+characterization. Verify the distinction against the worldview language guide,
+the consequence engine contract and the LAND mediation rules before writing.
 
 ### Check k.IM model actions and names
 
