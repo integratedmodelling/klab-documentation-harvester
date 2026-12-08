@@ -18,3 +18,9 @@ For example, the taxonomic authority guide explains that an accepted taxon code 
 Use working examples to establish exact spellings, parameters, imports and units. A transport DTO, proposed grammar, mock service or passing simulator test establishes only what that artifact exercises. Check edition-specific installation, release and service claims in the owning project. Distinguish, for example, instructions for the services stack from those for an older k.LAB release.
 
 For a full handbook, cover getting started, observing and interpreting, modeling and publishing, using the IDE, authorities and components, and developer integration wherever evidence permits. The YAML priorities control how much space each receives. Cross-link recurring concepts. Favor a short definition and a worked task over a second copy of an architecture narrative.
+
+## Command line
+
+Start with `klab-services/klab.cli/README.md` for the reader workflow. Check `KlabCLI`, `TerminalSession`, `ActorExecution`, and `TerminalLogs` for command names, arguments, state, exit codes, and local or remote routing. Check `klab-ide/conveyor.conf` for the installed launcher name. The relevant tests are `KlabCLITest`, `ActorExecutionTest`, `TerminalDiagnosticsTest` and `CertificateAuthenticationTest`.
+
+Show how to confirm service readiness, run one script file or synchronized test case, and diagnose a failure with `?` and `log`. State which commands require a local distribution, when it starts automatically, and which actions require an authorized certificate. Keep one-shot exit codes separate from interactive shell behavior. Verify help and a read-only command through the launcher where possible. Record whether live actor execution, service logs and installer behavior were checked against this edition.

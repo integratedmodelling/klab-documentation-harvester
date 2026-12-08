@@ -10,6 +10,7 @@ nav:
   - Home: index.md
   - Get started:
       - Make an observation in Modeler: guide/observations.md
+      - Command line: guide/cli.md
   - Digital twins:
       - Work in a twin: digital-twins/index.md
       - Agent-based modeling: digital-twins/agent-based-modeling.md

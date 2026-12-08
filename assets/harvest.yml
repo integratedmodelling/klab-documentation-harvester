@@ -7,6 +7,7 @@ editorial:
     - Developers integrating with k.LAB in Java or Python
   priorities:                         # Highest priority first
     - Help a newcomer make and interpret a first observation.
+    - Document terminal use of Modeler identity, local services, k.Actors scripts and test cases, status, and logs.
     - Treat digital twins as the primary user workspace, including focus, evidence, sharing, lifetime and agent-based modeling with k.Actors examples.
     - Maintain a reference for languages, scopes and each operational service before Java developers.
     - Explain semantic modeling and using the IDE through concrete tasks.
@@ -31,7 +32,14 @@ sources:
   exclude_paths: ['AGENTS.md', '.github/*', '.agents/*', '.claude/*', '.codex/*', '.impeccable/*', 'site/*']
   exclude_directories: [target, build, dist, node_modules, .venv, venv, __pycache__]
   evidence:                           # Project name -> extra globs for cited code, tests or assets
+    klab-ide:
+      - conveyor.conf
     klab-services:
+      - 'klab.cli/src/main/java/org/integratedmodelling/cli/KlabCLI.java'
+      - 'klab.cli/src/main/java/org/integratedmodelling/cli/Terminal*.java'
+      - 'klab.cli/src/main/java/org/integratedmodelling/cli/ActorExecution.java'
+      - '*/CertificateAuthenticationTest.java'
+      - 'klab.cli/src/test/java/org/integratedmodelling/cli/*Test.java'
       - '*/api/digitaltwin/ContextEvent.java'
       - '*/runtime/digitaltwin/ObservationBehaviors.java'
       - '*/runtime/digitaltwin/AgentDirectory.java'
