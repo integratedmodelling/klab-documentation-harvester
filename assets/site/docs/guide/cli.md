@@ -19,6 +19,10 @@ For an anonymous invocation, put `--skip-auth` before the command. For example, 
 
 Install and verify a local distribution in Modeler before you start services or run local behaviors.
 
+## Open a service dashboard
+
+Run `klab reasoner`, `klab resources`, `klab runtime`, or `klab resolver` to open that service type's web dashboard in your default browser. The CLI prefers an available local service and uses a remote service when it is the only one available. If there are several available remote services, the CLI lists their names. Use `klab runtime list` to see available Runtime services, then select an advertised name with `klab runtime -id "Research Runtime"`. On a headless machine the CLI prints the dashboard URL.
+
 ## Run a script or test case
 
 Choose a k.Actors script or test case available as a file, or use the URN of a behavior already synchronized with the local Resources service. Substitute your own file names and URNs in these commands.
@@ -30,7 +34,7 @@ klab run --urn my.project.script
 klab test --urn my.project.tests
 ```
 
-Both commands use local Resources and Runtime services. They reuse a running stack and start the installed distribution if any primary local service needs to come up. Set `--startup-timeout` to change the wait for services and `--timeout` to change the wait for execution. The defaults are 120 and 300 seconds respectively.
+Both commands use local Resources and Runtime services. They reuse a running stack and start the installed distribution if any primary local service needs to come up. Set `--startup-timeout` to change the wait for services and `--timeout` to change the wait for execution. The startup wait defaults to 120 seconds. Scripts and tests have no execution timeout unless you supply one.
 
 Script console output is printed as it arrives. Test runs print a summary and return a nonzero shell exit status if assertions fail or the test report is incomplete. In one-shot mode, exit status `0` means success, `1` means an execution or service failure, and `2` means invalid syntax or arguments. [Choose a k.LAB language](../reference/languages/index.md)
 
@@ -48,7 +52,7 @@ The CLI writes authentication and library diagnostics to `logs/cli.log` in the k
 klab log
 klab log --level WARN --lines 20 --follow
 klab log --local runtime --level ERROR
-klab log --remote SERVICE_ID --follow
+klab log --remote SERVICE_NAME --follow
 ```
 
-`log` shows the last 50 client log lines by default. `--level` sets the minimum severity, and `--follow` shows new entries until Ctrl+C. For service logs, select a service type or use the service ID shown by `?` to distinguish instances of the same type. The service must be reachable and your account must be authorized for its administrative log API. Health and severity use ANSI colors in capable terminals. Set `NO_COLOR` for plain text.
+`log` shows the last 50 client log lines by default. `--level` sets the minimum severity, and `--follow` shows new entries until Ctrl+C. For service logs, select a service type or use the advertised service name shown by `?` to distinguish instances of the same type. The service must be reachable and your account must be authorized for its administrative log API. Health and severity use ANSI colors in capable terminals. Set `NO_COLOR` for plain text.
