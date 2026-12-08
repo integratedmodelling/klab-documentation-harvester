@@ -21,16 +21,17 @@ Install and verify a local distribution before you start services or run local b
 
 ## Manage distributions
 
-Run `klab stack list` to see the builds available to this installation. The list identifies installed builds, builds in the published catalog, and builds compiled from a local source checkout. Add `--local` to show locally available builds or `--remote` to show published builds. Copy a `VERSION/RELEASE/BUILD` tag from the list and use it in place of `TAG` below.
+Run `klab stack list` to see the builds available to this installation. The list identifies installed builds, builds in the published catalog, and builds compiled from a local source checkout. It marks the selected local build with `(selected)`. Add `--local` to show locally available builds or `--remote` to show published builds. Copy a `VERSION/RELEASE/BUILD` tag from the list and use it in place of `TAG` below.
 
 | Command | What it does |
 | --- | --- |
+| `klab stack use TAG` | Save a locally available build for future service starts, including those triggered by scripts and tests. |
 | `klab stack verify TAG` | Check an installed build against its file manifest. |
 | `klab stack verify --remote TAG` | Stream the files for the published build and verify their sizes and hashes without installing them. |
 | `klab stack sync TAG` | Install or repair the published distribution containing the specified build. `synchronize` is an alias for `sync`. |
 | `klab stack delete TAG` | Remove the specified binary build from the local cache. If it is still published, you can download it again. |
 
-Stop local stack services before synchronizing or deleting a build. Synchronization applies the configured retention policy and can remove older installed builds. Manage source builds in the source checkout. The published catalog is read-only and removing a published build requires the release publisher's tools.
+Stop local stack services before switching builds, synchronizing, or deleting a build. Synchronization applies the configured retention policy and can remove older installed builds. Manage source builds in the source checkout. The published catalog is read-only and removing a published build requires the release publisher's tools.
 
 Use `klab stack --help` to check which stack commands your installed CLI supports.
 
@@ -49,7 +50,7 @@ klab run --urn my.project.script
 klab test --urn my.project.tests
 ```
 
-Both commands use local Resources and Runtime services. They reuse a running stack and start the installed distribution if any primary local service needs to come up. Set `--startup-timeout` to change the wait for services and `--timeout` to change the wait for execution. The startup wait defaults to 120 seconds. Scripts and tests have no execution timeout unless you supply one.
+Both commands use local Resources and Runtime services. They reuse a ready local stack. If local services need to start, the CLI starts them from the selected build and prints `Starting local k.LAB services...` to standard error. Set `--startup-timeout` to change the wait for services and `--timeout` to change the wait for execution. The startup wait defaults to 120 seconds. Scripts and tests have no execution timeout unless you supply one.
 
 Script console output is printed as it arrives. Test runs print a summary and return a nonzero shell exit status if assertions fail or the test report is incomplete. In one-shot mode, exit status `0` means success, `1` means an execution or service failure, and `2` means invalid syntax or arguments. [Choose a k.LAB language](../reference/languages/index.md)
 
