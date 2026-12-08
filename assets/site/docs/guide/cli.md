@@ -17,7 +17,22 @@ For an anonymous invocation, put `--skip-auth` before the command. For example, 
 | `klab services start` | Start the selected local distribution and wait for the service endpoints to become operational. |
 | `klab services stop` | Stop the local stack, including services started by an earlier CLI invocation. Auxiliary shutdown follows the engine setting. |
 
-Install and verify a local distribution in Modeler before you start services or run local behaviors.
+Install and verify a local distribution before you start services or run local behaviors. You can do this with the [stack commands](#manage-distributions) or in Modeler.
+
+## Manage distributions
+
+Run `klab stack list` to see the builds available to this installation. The list identifies installed builds, builds in the published catalog, and builds compiled from a local source checkout. Add `--local` to show locally available builds or `--remote` to show published builds. Copy a `VERSION/RELEASE/BUILD` tag from the list and use it in place of `TAG` below.
+
+| Command | What it does |
+| --- | --- |
+| `klab stack verify TAG` | Check an installed build against its file manifest. |
+| `klab stack verify --remote TAG` | Stream the files for the published build and verify their sizes and hashes without installing them. |
+| `klab stack sync TAG` | Install or repair the published distribution containing the specified build. `synchronize` is an alias for `sync`. |
+| `klab stack delete TAG` | Remove the specified binary build from the local cache. If it is still published, you can download it again. |
+
+Stop local stack services before synchronizing or deleting a build. Synchronization applies the configured retention policy and can remove older installed builds. Manage source builds in the source checkout. The published catalog is read-only and removing a published build requires the release publisher's tools.
+
+Use `klab stack --help` to check which stack commands your installed CLI supports.
 
 ## Open a service dashboard
 
