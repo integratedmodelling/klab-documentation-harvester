@@ -18,12 +18,15 @@ Maintain **Observation tables** under **Digital twins** and link to it from the 
 Begin with a scientific question the reader can answer with counts or percentages over a focused
 study area. Pair a small, complete `define table` namespace with a short k.Actors request using
 the same qualified name. Explain the cut boundary, Missing versus Empty versus zero, and how to
-print or export the captured result. Keep the handbook examples short and link to
+print or export the captured result. Include a small polygon example with complete native
+discovery, fractional membership, explicit overlap and Outside policies, and a physical-area
+or weighted-mean measure. Explain why an overlap total uses the union. Keep the examples short and link to
 `klab-services/docs/TABLES.md` for the full definition reference and
 `klab-services/docs/TABLES_IMPLEMENTATION.md` for Java, HTTP and the typed result.
 
 Check the authored map against `NumericTablePlan` and the executable k.IM examples, and trace
 submission and output through `TableModel`, `CoreActorLibrary` and `ObservationTableResult`.
+Verify polygon membership and physical measures using `SpatialTableReducer` and `TableCellGeometry`.
 Check Modeler submission and actor focus against the selected edition. Verify any claims about
 new reductions or time selection against the owning Runtime before giving readers an example.
 

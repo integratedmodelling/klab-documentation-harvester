@@ -38,6 +38,43 @@ at exactly 500 m belongs to Upper. The Missing row counts covered locations that
 elevation, and All includes that row. A nonempty Missing row has a valid-elevation count of
 zero. An Empty cell means no locations satisfy its selection.
 
+## Summarize elevation by region
+
+Use a polygon collection when the question is how much study area lies in each region or what
+the mean elevation is there. Regional totals use a sampling grid. Fractional membership cuts
+border cells at the polygon boundary. A mean uses only locations with a finite measurement.
+
+```kim
+namespace reports.terrain;
+
+define table regional_elevation as {
+  version: 1
+  inputs: {
+    height: {{ geography:Elevation in m }}
+    regions: {{ each earth:Region }}
+  }
+  dimensions: {
+    region: { objects: "regions", membership: "fraction", overlap: "error", outside: "bucket" }
+  }
+  measures: {
+    extent: { op: "area", unit: "ha" }
+    average: { op: "mean", source: "height", weight: "area", unit: "m" }
+  }
+  rows: ("region")
+  totals: ("rows")
+  cells: (
+    { id: "area", value: "extent", title: "Area ({unit})" }
+    { id: "mean", value: "average", title: "Mean elevation ({unit})" }
+  )
+};
+```
+
+In the focused twin, submit `reports.terrain.regional_elevation`. The table includes an
+Outside row for the part of the sampled footprint outside all regions. If polygon interiors
+overlap within the grid, this definition fails. For intentionally overlapping regions, use
+`overlap: "all"` and read All as the union of the contributing areas.
+[Object dimensions and spatial policies](https://github.com/integratedmodelling/klab-services/blob/develop/docs/TABLES.md#summarize-values-by-polygon)
+
 ## Print or export from a behavior
 
 In a behavior hosted by the Runtime that owns the twin, import `core.context as context`.

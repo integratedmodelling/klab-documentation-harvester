@@ -56,6 +56,8 @@ sources:
       - 'tools/validation/context-behavior-cessation.kactors.template'
       - '*/runtime/table/ObservationTableProcessor.java'
       - '*/runtime/table/NumericTablePlan.java'
+      - '*/runtime/table/SpatialTableReducer.java'
+      - '*/runtime/table/TableCellGeometry.java'
       - '*/api/data/table/ObservationTableResult.java'
       - '*/client/engine/TableModel.java'
       - 'klab.core.services/src/test/resources/tables/*.kim'
