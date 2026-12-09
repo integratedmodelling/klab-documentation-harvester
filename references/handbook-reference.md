@@ -12,6 +12,21 @@ Maintain **Agent-based modeling** as a child of **Digital twins** in the default
 - Trace a committed notification and a direct exchange. Verify canonical event names, semantic event phases and modeled time against the edition's Runtime. Show the difference between the root actor's `self` and `context.current()` inside an observation actor. Cover perception, monitoring and contact grants, stable references, current messaging handles, and the delivery guarantees of `tell`, `ask` and retained events. Check cohort membership notifications and cohort broadcast separately.
 - Start in `klab-services/docs/` with `AGENT_COMMUNICATION.md`, `AGENTS.md`, `KIM.md` and `PERSISTENT_TWINS.md`. Follow their claims to `ObservationBehaviors`, `ContextEvent`, `AgentDirectory`, the core actor verbs and `tools/validation/ContextBehaviorLiveCheck.java`. Read the current grammar and owning tests. Parse the examples, check handler dispatch and outcomes where possible, and record which revision and kind of verification support the page. A worktree ahead of a release needs an explicit compatibility note.
 
+## Observation tables
+
+Maintain **Observation tables** under **Digital twins** and link to it from the result guide.
+Begin with a scientific question the reader can answer with counts or percentages over a focused
+study area. Pair a small, complete `define table` namespace with a short k.Actors request using
+the same qualified name. Explain the cut boundary, Missing versus Empty versus zero, and how to
+print or export the captured result. Keep the handbook examples short and link to
+`klab-services/docs/TABLES.md` for the full definition reference and
+`klab-services/docs/TABLES_IMPLEMENTATION.md` for Java, HTTP and the typed result.
+
+Check the authored map against `NumericTablePlan` and the executable k.IM examples, and trace
+submission and output through `TableModel`, `CoreActorLibrary` and `ObservationTableResult`.
+Check Modeler submission and actor focus against the selected edition. Verify any claims about
+new reductions or time selection against the owning Runtime before giving readers an example.
+
 ## Languages and scopes
 
 For a language entry, describe the question it answers, where the source lives, the main constructs, a small annotated example and how a reader can check its result. Follow the authoritative grammars in `klab-languages` and the paired Services guides. Cover observable expressions, worldview ontologies, k.IM models, observation strategies and k.Actors. Identify embedded languages and output representations where they affect the author's task. Check both the grammar registration and the project storage rules for filename extensions. Verify execution support independently of parser acceptance.

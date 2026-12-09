@@ -8,7 +8,7 @@ editorial:
   priorities:                         # Highest priority first
     - Help a newcomer make and interpret a first observation.
     - Document terminal use of Modeler identity, local services, k.Actors scripts and test cases, status, and logs.
-    - Treat digital twins as the primary user workspace, including focus, evidence, sharing, lifetime and agent-based modeling with k.Actors examples.
+    - Treat digital twins as the primary user workspace, including focus, evidence, sharing, lifetime, agent-based modeling and observation tables.
     - Maintain a reference for languages, scopes and each operational service before Java developers.
     - Explain semantic modeling and using the IDE through concrete tasks.
     - Show how to discover and use authorities and components.
@@ -54,6 +54,11 @@ sources:
       - '*/runtime/neo4j/ContextEventJournalTest.java'
       - 'tools/validation/ContextBehaviorLiveCheck.java'
       - 'tools/validation/context-behavior-cessation.kactors.template'
+      - '*/runtime/table/ObservationTableProcessor.java'
+      - '*/runtime/table/NumericTablePlan.java'
+      - '*/api/data/table/ObservationTableResult.java'
+      - '*/client/engine/TableModel.java'
+      - 'klab.core.services/src/test/resources/tables/*.kim'
     klab-languages: ['*/src/org/integratedmodelling/languages/*.xtext', '*/src/org/integratedmodelling/languages/Generate*.mwe2']
 
 python:
