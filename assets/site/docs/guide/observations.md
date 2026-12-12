@@ -9,3 +9,5 @@ k.LAB calls the meaning you request an *observable*. The result of resolving tha
 When interpreting a result, distinguish the method that produced it from the evidence that contributed to it. The dataflow describes the computation. Provenance records the origins and history of the result.
 
 Drag the subject definition onto the twin panel and follow **Activities**. Select the resulting individual subject **as context**. Use the observable composer to request a quality your project can supply, then inspect its meaning, geometry and values in **Observations**. [Work in a digital twin](../digital-twins/index.md)
+
+Decide who should see the next change. [Compare digital twin configurations](../digital-twins/topologies.md).

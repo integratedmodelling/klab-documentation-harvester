@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="288" viewBox="0 0 540 243" role="img" aria-labelledby="title description">
+  <title id="title">A live parent with two private children</title>
+  <desc id="description">The parent supplies committed changes to both children. Each child stores its own work. Neither writes back to the parent.</desc>
+  <defs>
+    <marker id="tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 10 5 0 10Z" fill="#22694f"/></marker>
+  </defs>
+  <rect width="540" height="243" rx="16" fill="#f8faf8"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g transform="translate(129 16)">
+      <rect width="282" height="70" rx="12" fill="#155945" stroke="#155945" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#ffffff" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21q4-6 9 0t9 0 9 0 9 0M2 30q4-6 9 0t9 0 9 0 9 0 M13 13V4h14v9M13 8h6 M13 13h4"/></g>
+      <text x="64" y="30" fill="#ffffff" font-size="19" font-weight="700">Live parent</text>
+      <text x="64" y="52" fill="#e3f6eb" font-size="16">Shared basin gauges</text>
+    </g>
+    <path d="M209 88 V101 H134 V153" fill="none" stroke="#22694f" stroke-width="2.6" marker-end="url(#tip)"/>
+    <path d="M331 88 V101 H405 V153" fill="none" stroke="#22694f" stroke-width="2.6" marker-end="url(#tip)"/>
+    <text x="270" y="133" text-anchor="middle" fill="#15553e" font-size="16" font-weight="600">Read-only updates</text>
+    <g transform="translate(13 157)">
+      <rect width="243" height="70" rx="12" fill="#fff0d6" stroke="#dcb574" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#693e0b" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 32h19l-5-8h4l-6-9h3l-6-9-6 9h3l-6 9h4z M14 32v5 M26 13l4-7 6 10h-3l5 9h-5l5 7H29 M30 33v4"/></g>
+      <text x="64" y="30" fill="#693e0b" font-size="19" font-weight="700">Ana’s child</text>
+      <text x="64" y="52" fill="#775023" font-size="16">Restore wetlands</text>
+    </g>
+    <g transform="translate(284 157)">
+      <rect width="243" height="70" rx="12" fill="#fff0d6" stroke="#dcb574" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#693e0b" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21q4-6 9 0t9 0 9 0 9 0M2 30q4-6 9 0t9 0 9 0 9 0 M13 13V4h14v9M13 8h6 M13 13h4"/></g>
+      <text x="64" y="30" fill="#693e0b" font-size="19" font-weight="700">Ben’s child</text>
+      <text x="64" y="52" fill="#775023" font-size="16">Divert water</text>
+    </g>
+  </g>
+</svg>

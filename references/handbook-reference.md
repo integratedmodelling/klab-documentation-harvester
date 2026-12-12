@@ -2,7 +2,51 @@
 
 Use the opening question to connect philosophy and practice. For instance, two rainfall products can cover the same region while describing different quantities or time intervals. Explain how a shared worldview makes a question computable, how providers retain custody and attribution, and how the evidence in a twin lets a reader judge a result. Ground this account in `klab-services/docs/KLAB.md` and the semantic commons presentation. Link directly to the IDE setup and first observation.
 
-Give digital twins a chapter a scientist can use independently of Java. Follow one twin from creation or reopening through focus, observer, geometry and a completed activity. Explain which visible control selects the destination and which selects the bearer. Distinguish reading, submitting and deleting, and give the supported persistence and restart behavior. Consult the IDE twin guide, the Runtime views, `DIGITALTWINS.md`, `PERSISTENT_TWINS.md` and the persistence enum. Treat distributed composition proposals separately from capabilities in the edition.
+Give digital twins a chapter a scientist can use independently of Java. Follow one twin from creation or reopening through focus, observer, geometry and a completed activity. Explain which visible control selects the destination and which selects the bearer. Distinguish reading, submitting and deleting, and give the supported persistence and restart behavior. Consult the IDE twin guide, the Runtime views, `DIGITALTWINS.md`, `PERSISTENT_TWINS.md` and the persistence enum. Check the deployed edition against the supported composition profiles.
+
+## Digital twin configurations and topologies
+
+Maintain one illustrated decision guide at `digital-twins/topologies.md` in
+**Digital twins**, after the introduction. Link it from the first observation,
+the Java guide and Runtime reference. Keep its tasks and anchors stable on
+updates. Use the starter for new sites. Reconcile edited sites in place.
+
+Lead with one change a reader can trace, such as a survey correction in a
+river basin. For each arrangement name the writer, the recipients of the
+next change, the link the reader should save and a check they can perform.
+Give scientists a complete path before introducing code.
+
+1. Contrast two users of one working record with a guest reading a published
+   report. Show what a change of focus or observer does within the record.
+2. Follow two launches of one project. Show independent initialization and
+   the live parent with read-only inheritance and private outputs. Separate
+   template version changes from ordinary updates to a parent. Check extent,
+   lifetime, trust boundary, model visibility and supported nesting depth.
+3. For a federation, trace a numerical result to two aligned inputs and
+   identify the owner of the output. Check both the header view and the
+   prerequisites for executable, retained computation. Carry a shared storm
+   through two regional views. Identify where deduplication happens, what a
+   watch delivers and which observation can perceive a modeled phase.
+4. Give developers a valid manifest fragment and a small Java example with
+   explicit host, request identity, retry and refresh. Check published-route
+   access, group and individual approvals, downstream use of results, Hub
+   delegation and when CDS is needed. Separate the supported service build
+   from the client an operator actually supplies.
+
+Check `klab-services/docs/DIGITALTWINS.md`, `DIGITAL_TWIN_DEPLOYMENT.md`,
+`DIGITAL_TWIN_COMMUNICATION.md`, `FEDERATED_TWINS.md` and
+`TWIN_LINK_PERMISSIONS.md` against the evidence globs. Use
+`ProjectTwinDeploymentTest`, `ClientTwinCompositionTest` and
+`FixedHostCompositionRecoveryTest` to qualify examples. Recheck IDE,
+Resources and CLI labels. Pin public source links to a verified revision
+and record any additional worktree evidence privately.
+
+Keep the editable diagrams under `docs/media/twins/`. Use local SVGs with
+titles, descriptions, meaningful Markdown alternatives and text explaining
+the outcome. Label launch, publication, read-only and ongoing paths. Show
+overlapping sources and the owner of a calculation unambiguously. Render
+offline and at a phone width. Check every diagram, local anchor and snippet.
+Never overwrite a maintained site's custom content on initialization.
 
 ## Agent-based modeling
 

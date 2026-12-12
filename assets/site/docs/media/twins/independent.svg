@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="288" viewBox="0 0 540 243" role="img" aria-labelledby="title description">
+  <title id="title">Independent template launches</title>
+  <desc id="description">The project runs separately for each visitor. After initialization there is no connection between the records.</desc>
+  <defs>
+    <marker id="once" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 10 5 0 10Z" fill="#9b5b13"/></marker>
+  </defs>
+  <rect width="540" height="243" rx="16" fill="#f8faf8"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g transform="translate(129 16)">
+      <rect width="282" height="70" rx="12" fill="#155945" stroke="#155945" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#ffffff" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h12l4 5h18v21H3z M9 9V5h22v9 M10 23h12 M10 29h19"/></g>
+      <text x="64" y="30" fill="#ffffff" font-size="19" font-weight="700">Basin project</text>
+      <text x="64" y="52" fill="#e3f6eb" font-size="16">One recipe</text>
+    </g>
+    <path d="M209 88 V101 H134 V153" fill="none" stroke="#9b5b13" stroke-width="2.6" stroke-dasharray="6 6" marker-end="url(#once)"/>
+    <path d="M331 88 V101 H405 V153" fill="none" stroke="#9b5b13" stroke-width="2.6" stroke-dasharray="6 6" marker-end="url(#once)"/>
+    <text x="270" y="133" text-anchor="middle" fill="#824711" font-size="16" font-weight="600">Run once per visit</text>
+    <g transform="translate(13 157)">
+      <rect width="243" height="70" rx="12" fill="#fff0d6" stroke="#dcb574" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#693e0b" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 20 3l18 9-18 9z M2 20l18 9 18-9M2 28l18 9 18-9 M13 7l3 5 7-1 4 5"/></g>
+      <text x="64" y="30" fill="#693e0b" font-size="19" font-weight="700">Ana’s twin</text>
+      <text x="64" y="52" fill="#775023" font-size="16">Upper basin</text>
+    </g>
+    <g transform="translate(284 157)">
+      <rect width="243" height="70" rx="12" fill="#fff0d6" stroke="#dcb574" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#693e0b" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 20 3l18 9-18 9z M2 20l18 9 18-9M2 28l18 9 18-9 M13 7l3 5 7-1 4 5"/></g>
+      <text x="64" y="30" fill="#693e0b" font-size="19" font-weight="700">Ben’s twin</text>
+      <text x="64" y="52" fill="#775023" font-size="16">Lower basin</text>
+    </g>
+  </g>
+</svg>

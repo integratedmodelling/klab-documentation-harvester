@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="545" viewBox="0 0 540 460" role="img" aria-labelledby="title description">
+  <title id="title">Two regional views with a common storm feed</title>
+  <desc id="description">Both regions include the same storm source. A joint view follows each distinct source once. A local forecast twin watches the joint view.</desc>
+  <defs>
+    <marker id="tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 10 5 0 10Z" fill="#22694f"/></marker>
+  </defs>
+  <rect width="540" height="460" rx="16" fill="#f8faf8"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g transform="translate(12 16)">
+      <rect width="160" height="70" rx="12" fill="#e4f1f8" stroke="#77a9c5" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#133f59" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21q4-6 9 0t9 0 9 0 9 0M2 30q4-6 9 0t9 0 9 0 9 0 M13 13V4h14v9M13 8h6 M13 13h4"/></g>
+      <text x="64" y="30" fill="#133f59" font-size="19" font-weight="700">Gauges</text>
+      <text x="64" y="52" fill="#225474" font-size="16">West</text>
+    </g>
+    <g transform="translate(190 16)">
+      <rect width="160" height="70" rx="12" fill="#e4f1f8" stroke="#77a9c5" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#133f59" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 24a7 7 0 0 1-1-14 11 11 0 0 1 21 3 6 6 0 0 1 2 12H9z M12 30l-3 6 M21 30l-3 6 M30 30l-3 6"/></g>
+      <text x="64" y="30" fill="#133f59" font-size="19" font-weight="700">Storms</text>
+      <text x="64" y="52" fill="#225474" font-size="16">Shared</text>
+    </g>
+    <g transform="translate(368 16)">
+      <rect width="160" height="70" rx="12" fill="#e4f1f8" stroke="#77a9c5" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#133f59" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21q4-6 9 0t9 0 9 0 9 0M2 30q4-6 9 0t9 0 9 0 9 0 M13 13V4h14v9M13 8h6 M13 13h4"/></g>
+      <text x="64" y="30" fill="#133f59" font-size="19" font-weight="700">Gauges</text>
+      <text x="64" y="52" fill="#225474" font-size="16">East</text>
+    </g>
+    <path d="M92 88 V133" fill="none" stroke="#22694f" stroke-width="2.6" marker-end="url(#tip)"/>
+    <path d="M448 88 V133" fill="none" stroke="#22694f" stroke-width="2.6" marker-end="url(#tip)"/>
+    <path d="M250 88 V109 H195 V133" fill="none" stroke="#22694f" stroke-width="2.6" marker-end="url(#tip)"/>
+    <path d="M290 88 V109 H345 V133" fill="none" stroke="#22694f" stroke-width="2.6" marker-end="url(#tip)"/>
+    <g transform="translate(13 137)">
+      <rect width="243" height="70" rx="12" fill="#e0efe8" stroke="#82ad99" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#144b3a" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 20 3l18 9-18 9z M2 20l18 9 18-9M2 28l18 9 18-9 M13 7l3 5 7-1 4 5"/></g>
+      <text x="64" y="30" fill="#144b3a" font-size="19" font-weight="700">West view</text>
+      <text x="64" y="52" fill="#285b49" font-size="16">Host A</text>
+    </g>
+    <g transform="translate(284 137)">
+      <rect width="243" height="70" rx="12" fill="#e0efe8" stroke="#82ad99" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#144b3a" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 20 3l18 9-18 9z M2 20l18 9 18-9M2 28l18 9 18-9 M13 7l3 5 7-1 4 5"/></g>
+      <text x="64" y="30" fill="#144b3a" font-size="19" font-weight="700">East view</text>
+      <text x="64" y="52" fill="#285b49" font-size="16">Host B</text>
+    </g>
+    <path d="M134 209 V228 H209 V248" fill="none" stroke="#22694f" stroke-width="2.6" marker-end="url(#tip)"/>
+    <path d="M405 209 V228 H331 V248" fill="none" stroke="#22694f" stroke-width="2.6" marker-end="url(#tip)"/>
+    <g transform="translate(106 252)">
+      <rect width="328" height="70" rx="12" fill="#155945" stroke="#155945" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#ffffff" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 20 3l18 9-18 9z M2 20l18 9 18-9M2 28l18 9 18-9 M13 7l3 5 7-1 4 5"/></g>
+      <text x="64" y="30" fill="#ffffff" font-size="19" font-weight="700">Joint view on host C</text>
+      <text x="64" y="52" fill="#e3f6eb" font-size="16">One storm identity</text>
+    </g>
+    <path d="M157 324 V370" fill="none" stroke="#22694f" stroke-width="2.6" marker-end="url(#tip)"/>
+    <text x="306" y="354" text-anchor="middle" fill="#15553e" font-size="16" font-weight="600">Event notice</text>
+    <g transform="translate(106 374)">
+      <rect width="328" height="70" rx="12" fill="#fff0d6" stroke="#dcb574" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#693e0b" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 28H5l4-7V15a11 11 0 0 1 22 0v6l4 7z M15 33q5 9 10 0 M3 12l3-7 M37 12l-3-7"/></g>
+      <text x="64" y="30" fill="#693e0b" font-size="19" font-weight="700">Local forecast twin</text>
+      <text x="64" y="52" fill="#775023" font-size="16">Station responses</text>
+    </g>
+  </g>
+</svg>

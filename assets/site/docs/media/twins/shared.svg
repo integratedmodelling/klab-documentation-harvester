@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="416" viewBox="0 0 540 351" role="img" aria-labelledby="title description">
+  <title id="title">One working twin and a guest publication</title>
+  <desc id="description">Ana and Ben share a basin record. The owner publishes selected content to a separate guest report.</desc>
+  <defs>
+    <marker id="tip" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 10 5 0 10Z" fill="#22694f"/></marker>
+    <marker id="once" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 10 5 0 10Z" fill="#9b5b13"/></marker>
+    <marker id="back" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 5 0 10Z" fill="#22694f"/></marker>
+  </defs>
+  <rect width="540" height="351" rx="16" fill="#f8faf8"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g transform="translate(13 16)">
+      <rect width="243" height="70" rx="12" fill="#e4f1f8" stroke="#77a9c5" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#133f59" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="12" r="8"/><path d="M5 36v-4c0-6 7-10 15-10s15 4 15 10v4z"/></g>
+      <text x="64" y="30" fill="#133f59" font-size="19" font-weight="700">Ana</text>
+      <text x="64" y="52" fill="#225474" font-size="16">Field survey</text>
+    </g>
+    <g transform="translate(284 16)">
+      <rect width="243" height="70" rx="12" fill="#e4f1f8" stroke="#77a9c5" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#133f59" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="12" r="8"/><path d="M5 36v-4c0-6 7-10 15-10s15 4 15 10v4z"/></g>
+      <text x="64" y="30" fill="#133f59" font-size="19" font-weight="700">Ben</text>
+      <text x="64" y="52" fill="#225474" font-size="16">Hydrology lab</text>
+    </g>
+    <path d="M134 92 V142" fill="none" stroke="#22694f" stroke-width="2.6" marker-start="url(#back)" marker-end="url(#tip)"/>
+    <path d="M405 92 V142" fill="none" stroke="#22694f" stroke-width="2.6" marker-start="url(#back)" marker-end="url(#tip)"/>
+    <text x="270" y="123" text-anchor="middle" fill="#15553e" font-size="16" font-weight="600">Read and write</text>
+    <g transform="translate(85 148)">
+      <rect width="370" height="70" rx="12" fill="#155945" stroke="#155945" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#ffffff" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 20 3l18 9-18 9z M2 20l18 9 18-9M2 28l18 9 18-9 M13 7l3 5 7-1 4 5"/></g>
+      <text x="64" y="30" fill="#ffffff" font-size="19" font-weight="700">Shared basin twin</text>
+      <text x="64" y="52" fill="#e3f6eb" font-size="16">One observation history</text>
+    </g>
+    <path d="M137 220 V260" fill="none" stroke="#9b5b13" stroke-width="2.6" stroke-dasharray="6 6" marker-end="url(#once)"/>
+    <text x="286" y="246" text-anchor="middle" fill="#824711" font-size="16" font-weight="600">Owner publishes</text>
+    <g transform="translate(85 265)">
+      <rect width="370" height="70" rx="12" fill="#fff0d6" stroke="#dcb574" stroke-width="1.5"/>
+      <g transform="translate(12 15)" stroke="#693e0b" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h16l8 8v26H8z M24 3v9h8 M13 30l6-8 5 4 4-6 M14 16h6"/></g>
+      <text x="64" y="30" fill="#693e0b" font-size="19" font-weight="700">Guest view</text>
+      <text x="64" y="52" fill="#775023" font-size="16">Selected report only</text>
+    </g>
+  </g>
+</svg>

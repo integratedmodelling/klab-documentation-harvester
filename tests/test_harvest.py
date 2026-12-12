@@ -1,10 +1,12 @@
 import contextlib
 import io
 import json
+import re
 import subprocess
 import sys
 import tempfile
 import unittest
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import yaml
@@ -56,6 +58,33 @@ class HarvestTest(unittest.TestCase):
 
     def configure(self, config):
         put(self.site / "harvest.yml", yaml.safe_dump(config, sort_keys=False))
+
+    def test_twin_topologies_are_portable_and_survive_editorial_changes(self):
+        harvest.init_site(self.site)
+        nav = yaml.safe_load((self.site / "mkdocs.yml").read_text(encoding="utf-8"))["nav"]
+        chapter = next(item["Digital twins"] for item in nav if "Digital twins" in item)
+        path = "digital-twins/topologies.md"
+        self.assertIn({"Configurations and topologies": path}, chapter)
+        docs = self.site / "docs"
+        page = docs / path
+        article = page.read_text(encoding="utf-8")
+        for example in ('"hierarchical": true', "connectReadOnlyOn", "watchComposition"):
+            self.assertIn(example, article)
+        figures = re.findall(r"!\[([^\]]+)\]\(\.\./media/twins/([\w-]+\.svg)\)", article)
+        self.assertEqual({name for _, name in figures},
+                         {"shared.svg", "independent.svg", "hierarchy.svg", "federation.svg", "regions.svg"})
+        for alt, name in figures:
+            self.assertTrue(alt.strip())
+            root = ET.parse(docs / "media" / "twins" / name).getroot()
+            self.assertTrue(root.findtext("{*}title"))
+            self.assertTrue(root.findtext("{*}desc"))
+            self.assertIn("viewBox", root.attrib)
+        for ref in ("digital-twins/index.md", "developers/java.md", "reference/services/runtime/index.md"):
+            self.assertIn("topologies.md", (docs / ref).read_text(encoding="utf-8"))
+        edited = article + "\nLocal example.\n"
+        put(page, edited)
+        harvest.init_site(self.site)
+        self.assertEqual(edited, page.read_text(encoding="utf-8"))
 
     def test_discovery_and_policy_change(self):
         harvest.init_site(self.site)

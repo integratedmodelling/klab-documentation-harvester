@@ -9,6 +9,7 @@ editorial:
     - Help a newcomer make and interpret a first observation.
     - Document terminal use of Modeler identity, local services, k.Actors scripts and test cases, status, and logs.
     - Treat digital twins as the primary user workspace, including focus, evidence, sharing, lifetime, agent-based modeling and observation tables.
+    - Illustrate twin configurations with application examples, project settings and Java connections.
     - Maintain a reference for languages, scopes and each operational service before Java developers.
     - Explain semantic modeling and using the IDE through concrete tasks.
     - Show how to discover and use authorities and components.
@@ -34,6 +35,7 @@ sources:
   evidence:                           # Project name -> extra globs for cited code, tests or assets
     klab-ide:
       - conveyor.conf
+      - '*/components/DigitalTwinSettingsPane.java'
     klab-services:
       - 'klab.cli/src/main/java/org/integratedmodelling/cli/KlabCLI.java'
       - 'klab.cli/src/main/java/org/integratedmodelling/cli/Terminal*.java'
@@ -43,6 +45,32 @@ sources:
       - 'klab.core.common/src/main/java/org/integratedmodelling/common/distribution/StackImpl.java'
       - 'klab.core.common/src/main/java/org/integratedmodelling/common/distribution/DistributionImpl.java'
       - 'klab.core.common/src/test/java/org/integratedmodelling/common/distribution/StackImplTest.java'
+      # Twin launch, inheritance, federation and the operator-visible controls.
+      - '*/api/settings/DigitalTwinDefinition.java'
+      - '*/api/services/runtime/objects/TwinDeployment.java'
+      - '*/api/services/runtime/objects/TwinPublication.java'
+      - '*/api/services/runtime/objects/TwinComposition.java'
+      - '*/api/services/runtime/objects/TwinLinkPolicy.java'
+      - '*/api/services/runtime/objects/TwinDelegation.java'
+      - '*/client/scope/ClientTwinCompositionTest.java'
+      - '*/services/federation/TwinGroupTransportTest.java'
+      - '*/runtime/ProjectTwinDeploymentTest.java'
+      - '*/runtime/digitaltwin/scheduler/InheritedRecompute.java'
+      - '*/runtime/neo4j/FederatedEvents.java'
+      - '*/runtime/neo4j/TwinLinks.java'
+      - '*/runtime/neo4j/CompositionLineage.java'
+      - '*/runtime/neo4j/FixedHostCompositionRecoveryTest.java'
+      - '*/controllers/RuntimeTwinCompositionController.java'
+      - '*/controllers/RuntimeTwinDeploymentController.java'
+      - '*/controllers/RuntimeTwinPublicationController.java'
+      - '*/webui/ProjectTwinSettings.vue'
+      - '*/webui/extensions/RuntimeTwinTemplate.vue'
+      - '*/webui/twin/RuntimeDeploymentForm.vue'
+      - '*/api/ServicesAPI.java'
+      - '*/api/scope/ContextScope.java'
+      - '*/api/services/RuntimeService.java'
+      - '*/client/scope/ClientContextScope.java'
+      - '*/services/runtime/RuntimeService.java'
       - '*/api/digitaltwin/ContextEvent.java'
       - '*/runtime/digitaltwin/ObservationBehaviors.java'
       - '*/runtime/digitaltwin/AgentDirectory.java'
