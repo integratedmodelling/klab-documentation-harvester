@@ -4,10 +4,36 @@ Use the opening question to connect philosophy and practice. For instance, two r
 
 Give digital twins a chapter a scientist can use independently of Java. Follow one twin from creation or reopening through focus, observer, geometry and a completed activity. Explain which visible control selects the destination and which selects the bearer. Distinguish reading, submitting and deleting, and give the supported persistence and restart behavior. Consult the IDE twin guide, the Runtime views, `DIGITALTWINS.md`, `PERSISTENT_TWINS.md` and the persistence enum. Check the deployed edition against the supported composition profiles.
 
+## Deploy a project for a decision
+
+Maintain `digital-twins/project-deployment.md` as the first page in the
+**Digital twins** chapter. Link it from the twin overview, the command line
+and the topology guide. Use a single case such as deciding where to survey
+a watershed. Give the reader an end-to-end path from a saved k.IM project to
+one working twin, then show how to read the evidence and return to its URL.
+
+- Start with the decision, the outputs and their prerequisites. Show the
+  direct deployment mode, persistence, the root namespace and the role of
+  `@init`. Explain what a successful deployment looks like.
+- Verify preview, extent selection and confirmation against
+  `RuntimeDeploymentForm`, the IDE project-drop path in `WorkspaceEditor`,
+  and `TerminalSession` with `TerminalTwinDeployment`.
+- Check configured and deploy-time dependency lists, precedence, visibility
+  and retained revisions against `DigitalTwinDefinition`,
+  `ProjectTwinDeployments`, `ServiceContextScope` and the owning tests.
+  Qualify availability against the Runtime and client builds.
+- Show a resulting observation and how to assess its provenance or summarize
+  it with a table. Link to the access, guest publication, template and
+  federation guidance when those choices matter.
+
+Use `klab-services/docs/DIGITAL_TWIN_DEPLOYMENT.md` and `DIGITALTWINS.md` as
+the user-facing source guides. Keep their direct-deployment path prominent
+when updating the handbook and record verification and any release gaps.
+
 ## Digital twin configurations and topologies
 
 Maintain one illustrated decision guide at `digital-twins/topologies.md` in
-**Digital twins**, after the introduction. Link it from the first observation,
+**Digital twins**, after the direct deployment guide and twin overview. Link it from the first observation,
 the Java guide and Runtime reference. Keep its tasks and anchors stable on
 updates. Use the starter for new sites. Reconcile edited sites in place.
 

@@ -56,7 +56,7 @@ Script console output is printed as it arrives. Test runs print a summary and re
 
 ## Work in a scope interactively
 
-Use `scope create NAME` or `scope connect URL` to select a digital twin. Use `scope list` to list the contexts visible on the selected Runtime. Once inside a twin, `scope focus OBSERVATION_ID` selects an observation, `scope up` moves to its parent scope and `scope reset` returns you to the user scope. Type `?` to check the selected twin, focus and observer. With a live agent in the selected scope, `scope send TYPE TEXT` sends a custom message.
+Use `scope deploy SOURCE` to initialize a saved project as a working twin. [Deploy a project for a decision](../digital-twins/project-deployment.md) shows the required extent and dependency options. Use `scope create NAME` to start an exploratory context or `scope connect URL` to reopen a deployed twin. Use `scope list` to list the contexts visible on the selected Runtime. Once inside a twin, `scope focus OBSERVATION_ID` selects an observation, `scope up` moves to its parent scope and `scope reset` returns you to the user scope. Type `?` to check the selected twin, focus and observer. With a live agent in the selected scope, `scope send TYPE TEXT` sends a custom message.
 
 Use `state set NAME VALUE` and `state get NAME` to keep values for the current shell. `state set --prompt NAME` asks for input interactively. Use `exit` or Ctrl+D to leave. [Understand scopes](../reference/scopes.md) · [Work in a digital twin](../digital-twins/index.md)
 

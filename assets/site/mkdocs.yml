@@ -12,6 +12,7 @@ nav:
       - Make an observation in Modeler: guide/observations.md
       - Command line: guide/cli.md
   - Digital twins:
+      - Deploy a project for a decision: digital-twins/project-deployment.md
       - Work in a twin: digital-twins/index.md
       - Configurations and topologies: digital-twins/topologies.md
       - Agent-based modeling: digital-twins/agent-based-modeling.md

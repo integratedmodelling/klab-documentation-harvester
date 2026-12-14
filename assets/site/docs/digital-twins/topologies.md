@@ -18,16 +18,16 @@ to each one and how does a change travel between them?
 | Two providers should keep their own records and combine selected inputs. | [Federation](#a-joint-view-across-providers) |
 | A forecast should follow two regional networks that share a weather feed. | [Nested federation](#one-storm-across-two-regions) |
 
-For setup, go to [Configure a project](#configure-a-project) or
-[Connect from Java](#connect-from-java). The diagrams show how information
+For one decision-ready working record, start with [Deploy a project for a decision](project-deployment.md).
+This page also covers [template setup](#configure-a-project) and
+[Java connections](#connect-from-java). The diagrams show how information
 moves. A dashed arrow marks a separate launch or publication. A solid
 arrow marks an ongoing connection.
 
 ## One record for a team
 
 Ana surveys the riverbed. Ben checks gauge readings. Both need to correct
-the same study. Create a twin in **Digital Twins** in Modeler or deploy the
-basin project once as a **Digital twin**. Give each colleague the necessary
+the same study. [Deploy the basin project directly](project-deployment.md) as a **Digital twin** so the team opens a prepared study. Modeler can also create a working context for a new exploration. Give each colleague the necessary
 rights and the same Runtime and twin ID.
 
 ![Ana and Ben work in one basin twin. The owner can separately publish a report for guests.](../media/twins/shared.svg)
